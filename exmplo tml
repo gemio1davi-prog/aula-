@@ -1,0 +1,16 @@
+
+<!DOCTYPE html>
+<html>  
+    <head|>
+        <meta>
+    </head>
+   <body>
+       <h1 id="titulo"> meu primeiro html </h1>
+      <p class="texto">
+        que viagem mano
+      </p>
+      <h4 id="texto-dois">fato sobre o Nicolas </h4>
+      <p class="texto"> o Nicolas adora uma caldo de cana com 51 comendo um pastel de queijo </p>
+      <img src="https://i0.wp.com/entrementes.com.br/wp-content/uploads/2017/04/pasteis.png?resize=385%2C285"
+      alt="imagem de caldo de cana com pastel">
+   </body>
